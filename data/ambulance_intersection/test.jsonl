@@ -1,0 +1,225 @@
+{"image": "images/f_000555.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000119.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000308.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000723.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_001331.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_001294.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000357.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000287.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000500.png", "action_id": "IDLE", "instruction": "Keep the current lane and speed."}
+{"image": "images/f_001251.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_001344.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000706.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000346.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000433.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_000819.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_001221.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000480.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_001306.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000057.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000282.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000183.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_001256.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000373.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001115.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_000715.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000902.png", "action_id": "IDLE", "instruction": "Keep the current lane and speed."}
+{"image": "images/f_000185.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000694.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000111.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000926.png", "action_id": "IDLE", "instruction": "Keep the current lane and speed."}
+{"image": "images/f_000214.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000316.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000600.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_001139.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_001455.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_001226.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000194.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000851.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_000464.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000377.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000993.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000012.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000839.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_000979.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_001304.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000815.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_000883.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000775.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_001333.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000519.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000049.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_000856.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000589.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000176.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000967.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000709.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000879.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000445.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001010.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000135.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000965.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_001206.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000071.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_001352.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000810.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000973.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000125.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000843.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000654.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000301.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001089.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_001020.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000607.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_001157.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_001391.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_000332.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000081.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_001471.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000359.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000868.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_001420.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_001345.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_001084.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000229.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001299.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000174.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000013.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_000722.png", "action_id": "IDLE", "instruction": "Keep the current lane and speed."}
+{"image": "images/f_001458.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000483.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000783.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_001223.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_000535.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000991.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000295.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_000676.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_001358.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000390.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_001036.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000110.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000379.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_000780.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_001422.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000835.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_001164.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_001117.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000840.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000193.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001076.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000934.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_001240.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000707.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_001224.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000862.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000150.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000490.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000522.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000846.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000114.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_001046.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_001441.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_001030.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_001440.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000795.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000063.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_001387.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000112.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_001480.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000052.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_001072.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000651.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000412.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_001466.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_001142.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_001300.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_001136.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_001265.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_000873.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_000016.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_001239.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000877.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000697.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000366.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000598.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_001092.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000414.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000841.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000759.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_001295.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_000597.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_001278.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_001291.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_001063.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000912.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_001325.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_000563.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_000486.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_001170.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000660.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000413.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_001147.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_001465.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000658.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000015.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000630.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000003.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000796.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000044.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000655.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_001376.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_001165.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000646.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000805.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_001309.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_000327.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000766.png", "action_id": "IDLE", "instruction": "Stay steady in this lane."}
+{"image": "images/f_000388.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000022.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000047.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000559.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000302.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000992.png", "action_id": "IDLE", "instruction": "Keep the current lane and speed."}
+{"image": "images/f_000667.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000274.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000456.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000235.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001428.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_001423.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
+{"image": "images/f_001178.png", "action_id": "FASTER", "instruction": "Go quicker; open stretch ahead."}
+{"image": "images/f_000669.png", "action_id": "IDLE", "instruction": "Hold speed and lane."}
+{"image": "images/f_001155.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_001209.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000172.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000309.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000258.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_000279.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_000321.png", "action_id": "SLOWER", "instruction": "Slow down to stay safe."}
+{"image": "images/f_001276.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_001416.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000653.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_001390.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_000040.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000079.png", "action_id": "SLOWER", "instruction": "Reduce speed—caution ahead."}
+{"image": "images/f_001252.png", "action_id": "FASTER", "instruction": "Accelerate; a safe gap is ahead."}
+{"image": "images/f_001128.png", "action_id": "FASTER", "instruction": "Increase speed; safe gap ahead."}
+{"image": "images/f_000101.png", "action_id": "SLOWER", "instruction": "Decelerate—possible hazard ahead."}
+{"image": "images/f_000140.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_000142.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000791.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_000720.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000496.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_000216.png", "action_id": "SLOWER", "instruction": "Reduce speed—collision risk ahead."}
+{"image": "images/f_001383.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000565.png", "action_id": "IDLE", "instruction": "Continue unchanged."}
+{"image": "images/f_000960.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000977.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_000761.png", "action_id": "IDLE", "instruction": "Maintain pace; no lane change."}
+{"image": "images/f_001013.png", "action_id": "FASTER", "instruction": "Accelerate—path looks clear."}
+{"image": "images/f_001137.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000686.png", "action_id": "IDLE", "instruction": "Keep the current lane and speed."}
+{"image": "images/f_000990.png", "action_id": "IDLE", "instruction": "Remain in lane with current speed."}
+{"image": "images/f_000424.png", "action_id": "SLOWER", "instruction": "Drop speed; the gap is tight."}
+{"image": "images/f_001041.png", "action_id": "FASTER", "instruction": "Speed up to target pace."}
+{"image": "images/f_000098.png", "action_id": "SLOWER", "instruction": "Back off the throttle; traffic up ahead."}
+{"image": "images/f_001405.png", "action_id": "FASTER", "instruction": "Pick up pace—no blockers."}
